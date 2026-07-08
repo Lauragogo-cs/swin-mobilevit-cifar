@@ -1,0 +1,13 @@
+name: core5
+dataset: cifar10
+pretrained: true
+augmentation: strong
+few_shot: 20
+batch_size: 64
+epochs: 60
+optimizer: adamw
+lr: 0.001
+weight_decay: 0.0001
+mixup_alpha: 0.0
+cutmix_alpha: 0.0
+linear_probe: false

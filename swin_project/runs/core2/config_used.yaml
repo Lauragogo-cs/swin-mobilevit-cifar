@@ -1,0 +1,13 @@
+augmentation: weak
+batch_size: 128
+cutmix_alpha: 0.0
+dataset: cifar10
+epochs: 50
+few_shot: 0
+linear_probe: false
+lr: 0.0005
+mixup_alpha: 0.0
+name: core2
+optimizer: adamw
+pretrained: true
+weight_decay: 0.0001

@@ -1,0 +1,13 @@
+name: e4
+dataset: cifar10
+pretrained: true
+augmentation: weak
+few_shot: 0
+batch_size: 128
+epochs: 40
+optimizer: sgd
+lr: 0.1
+weight_decay: 0.0005
+mixup_alpha: 0.0
+cutmix_alpha: 0.0
+linear_probe: false

@@ -1,0 +1,12 @@
+sigma=0.0_occ=0, acc=82.15
+sigma=0.0_occ=8, acc=78.24
+sigma=0.0_occ=16, acc=54.15
+sigma=0.5_occ=0, acc=79.17
+sigma=0.5_occ=8, acc=74.32
+sigma=0.5_occ=16, acc=50.96
+sigma=1.0_occ=0, acc=63.60
+sigma=1.0_occ=8, acc=60.11
+sigma=1.0_occ=16, acc=41.26
+sigma=2.0_occ=0, acc=58.16
+sigma=2.0_occ=8, acc=55.00
+sigma=2.0_occ=16, acc=38.91

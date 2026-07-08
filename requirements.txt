@@ -1,0 +1,9 @@
+torch
+torchvision
+timm
+pyyaml
+matplotlib
+scikit-learn
+umap-learn
+thop
+numpy
